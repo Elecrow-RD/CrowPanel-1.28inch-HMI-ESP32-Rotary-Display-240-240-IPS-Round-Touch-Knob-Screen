@@ -6,7 +6,9 @@
 
 |      | Hardware | Software | Remark |
 | ---- | -------- | -------- | ------ |
-| 1    | V1.0     | V1.0     | latest |
+| 1    | V1.0     | V1.0     | old    |
+| 2    | V1.1     | V1.0     | old    |
+| 3    | V1.2     | V1.0     | latest |
 
 ### 3, product information
 
@@ -28,7 +30,7 @@
 | Hardware               |                                                              |
 | UART Interface         | 2x UART, 4P 1.25mm                                           |
 | I2C interface          | 4P 1.25mm                                                    |
-| FPC connector          | 12P, Power supply burning port                               |
+| FPC connector          | 12P, Power supply burning port,Pitch: 0.5 mm.                |
 | Button                 | RESET button, BOOT button, confirmation button (knob press switch) |
 | LED Light              | Power indicator, LED ambient light                           |
 | Other                  |                                                              |
@@ -36,7 +38,7 @@
 | Operating temperature  | -20~65℃                                                      |
 | Storage temperature    | -40~80℃                                                      |
 | Operation Power        | Module：DC5V  Main Chip：3.3V                                |
-| Size                   | 48\*48*33mm                                                   |
+| Size                   | 48\*48*33mm                                                  |
 | Shell                  | Aluminum alloy + plastic + acrylic                           |
 | Net Weight             | 50g                                                          |
 
