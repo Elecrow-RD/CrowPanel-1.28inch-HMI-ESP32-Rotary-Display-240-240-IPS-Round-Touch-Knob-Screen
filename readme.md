@@ -10,6 +10,10 @@
 | 2    | V1.1     | V1.0     | old    |
 | 3    | V1.2     | V1.0     | latest |
 
+### Version Update and Optimization:
+
+The new version includes only hardware optimizations; normal programming operations remain the same as in the first version.
+
 ### 3, product information
 
 #### Display Module Specifications
